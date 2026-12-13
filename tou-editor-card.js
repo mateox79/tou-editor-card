@@ -551,7 +551,7 @@ if (!window.customCards.some((c) => c.type === "tou-editor-card")) {
     name: "TOU Editor Card",
     description: "Compact Time-of-Use table for solar inverters with in-place editing.",
     preview: false,
-    documentationURL: "https://github.com/YOUR-USER/tou-editor-card",
+    documentationURL: "https://github.com/mateox79/tou-editor-card",
   });
 }
 
