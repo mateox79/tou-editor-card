@@ -1,4 +1,5 @@
 # TOU Editor Card
+[![Abrir en Home Assistant e instalar con HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mateox79&repository=tou-editor-card&category=plugin)
 
 Tabla compacta de **Tiempo de uso (Time of Use)** para inversores Deye / Sunsynk
 (integración Solarman) con **edición directa**: escribes en la propia celda, sin abrir diálogos.
@@ -19,6 +20,15 @@ Compact **Time-of-Use** table for Deye / Sunsynk inverters with **in-place editi
 - Español e inglés según el idioma de Home Assistant. Sin dependencias.
 
 ## Instalación
+
+
+### HACS (recomendado)
+
+[![Abrir en Home Assistant e instalar con HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mateox79&repository=tou-editor-card&category=plugin)
+
+Pulsa el botón, confirma en Home Assistant y pulsa **Descargar**. Después recarga el navegador.
+
+
 
 ### HACS (repositorio personalizado)
 
